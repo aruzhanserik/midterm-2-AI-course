@@ -40,8 +40,8 @@ What that lets you say (one sentence):The data do not show that the agent is mor
 
 | design | chance of 5 correct in a row | expected wrong invoices per night |
 |---|---|---|
-| agent | | |
-| workflow | | |
+| agent |0.5905 |85 |
+| workflow |0.4437 |127.5 |
 
 ### 1e. Decision (at most 150 words)
 
