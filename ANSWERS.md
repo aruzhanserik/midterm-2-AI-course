@@ -119,5 +119,5 @@ Why (at most 40 words): Better reward so +400 for a correct close and -4000 for 
 
 ### Q5
 
-Number:
-Why (at most 40 words):
+Number: 92400
+Why (at most 40 words): A function approximator gives similar values to similar states, so it does not need to visit all 92400 entries. But together with bootstrapping and off-policy learning (the deadly triad), training can become unstable.
