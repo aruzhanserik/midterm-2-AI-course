@@ -114,8 +114,8 @@ Why (at most 40 words): With gamma = 0 the agent cares only about the next rewar
 
 ### Q4
 
-Number:
-Why (at most 40 words):
+Number: -104400
+Why (at most 40 words): Better reward so +400 for a correct close and -4000 for a wrong close, like real company value. The agent can still cheat by sending hard invoices to "ask a person", so they never count as wrong.
 
 ### Q5
 
