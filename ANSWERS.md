@@ -10,7 +10,9 @@ Fingerprint:`474863a2`
 
 ## AI-use declaration
 
-(About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used Python to run the code and obtain the results from my own dataset. I reviewed the outputs and checked the calculations to make sure they matched the required formulas from the README. When I had difficulties understanding some concepts I used Claude to help clarify them.
+I also used Claude to help check my Python code for processing the provided datasets and calculating the required metrics. I also used it to proofread my writing, correct grammar, and if needed make my explanations clearer to understand. The answers, reasoning, and final decisions in this submission are my own.
+
 
 ## Part 1: Agent or workflow?
 
