@@ -99,8 +99,8 @@ Remaining risk: the agent still reads untrusted invoice text, so a new trick can
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number: 4.8215
+Why (at most 40 words): Accuracy went up only 4 points but one correct answer costs about 4.8 times more. Thinking tokens are paid as output and long thinking can even make answers worse (overthinking).
 
 ### Q2
 
