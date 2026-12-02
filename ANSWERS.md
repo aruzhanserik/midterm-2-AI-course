@@ -25,16 +25,16 @@ Fingerprint:`474863a2`
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent |36 |0.90 |0.7695 |0.9604 |
+| workflow |34 |0.85 |0.7093 |0.9294 |
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent |16 |12 |8 |
+| workflow |16 |11 |7 |
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no):yes 
+What that lets you say (one sentence):The data do not show that the agent is more accurate than the workflow since the intervals overlap.
 
 ### 1d. Reliability
 
