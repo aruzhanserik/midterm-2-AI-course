@@ -104,13 +104,13 @@ Why (at most 40 words): Accuracy went up only 4 points but one correct answer co
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number: 10900
+Why (at most 40 words): An agent sends all its context again at every step. So unused skill bodies would be paid many times and they fill the context window, which can make answers worse.
 
 ### Q3
 
-Number:
-Why (at most 40 words):
+Number: 1361.6
+Why (at most 40 words): With gamma = 0 the agent cares only about the next reward, not the future. For a business this is bad, for example it never gives a discount that would keep a customer for a long time.
 
 ### Q4
 
