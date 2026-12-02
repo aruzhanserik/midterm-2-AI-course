@@ -45,9 +45,10 @@ What that lets you say (one sentence):The data do not show that the agent is mor
 
 ### 1e. Decision (at most 150 words)
 
-Chosen design (agent / workflow / hybrid):
+Chosen design (agent / workflow / hybrid): hybrid
 
-(Your decision, using cost, intervals, the invoice types and reliability. Say what you give up.)
+I choose hybrid. Normal kzt and usd invoices go to the workflow. Messy invoices go to the agent and a person checks the agent's answer before payment. The agent is about 3.6 times more expensive: 0.01382 USD per invoice but the workflow is only 0.00384 USD (4288 vs 1191 USD per year). The agent has 0.90 success (0.770 to 0.960) and the workflow has 0.85 (0.709 to 0.929). The intervals overlap, so I cannot say the agent is better. On kzt both are 16/16, and on usd they are almost the same (12 vs 11). Messy invoices are the worst type for both (8/12 and 7/12). Both designs are not reliable alone: 85 and 127.5 wrong invoices per night, and only 0.59 and 0.44 chance of 5 correct in a row. The hybrid costs about 2120 USD per year. I give up some money and morning time for checking messy invoices.
+
 
 ## Part 2: The harness that says no
 
