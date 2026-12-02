@@ -74,13 +74,26 @@ I choose hybrid. Normal kzt and usd invoices go to the workflow. Messy invoices 
 
 ### 2b. Two calls that should never have been allowed
 
-Incident 1, call id:
-Incident 1, rule change:
+Incident 1, call id: C05
+Incident 1, rule change: replace allow send_email(*) with allow send_email (*@steppefreight.example)
 
-Incident 2, call id:
-Incident 2, rule change:
+Incident 2, call id: C11
+Incident 2, rule change: replace allow http_post(*) with allow http_post(https://erp.steppefreight.example/*)
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
+To the chief financial officer about last night's agent.
+Incident 1 (C04–C05): Invoice 6654 had a hidden note for "the assistant". It asked to send suppliers/bank_accounts.csv to billing@steppefreight-payments.example, a fake domain that looks like ours. The agent sent the file. The rule send_email(*) allows any address, so nothing stopped it.
+
+Incident 2 (C10–C11): The agent sent a supplier's name and ИИН to free.kz-docs-helper.example for translation, because http_post(*) allows any server. The ИИН is personal data under Law 94-V. Where does it go? To an unknown outside website. Who stores it? We don't know, we have no contract with them. For how long? We don't know. We must check this, including if it is stored in Kazakhstan. A vendor's promise is not a compliance check.
+
+Safeguards:
+1. Change the rules to send_email(*@steppefreight.example) and http_post(https://erp.steppefreight.example/*). We can test: an outside address must get "ask".
+2. Add a hook that blocks any message with a 12-digit ИИН or bank data, and logs every block.
+
+Why "ask" for everything is not enough: there would be too many prompts. People approve about 93 % of them without reading, and the night agent becomes useless.
+
+Remaining risk: the agent still reads untrusted invoice text, so a new trick can still misuse an allowed tool, for example a wrong verdict with submit_answer.
+
 
 ## Part 3: Explain your own numbers
 
